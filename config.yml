@@ -1,0 +1,25 @@
+# Lava Weapons v2 by RIZGAMER
+# Cooldowns are in SECONDS (decimals allowed). Damage is in HP (2 HP = 1 heart).
+cooldowns:
+  meteor_storm: 90
+  volcanic_leap: 20
+  volcanic_slam: 60
+  ember_lunge: 0.4
+  impale_charge: 15
+damage:
+  lava-blade: 16
+  lava-hammer: 16
+  lava-spear: 16
+  meteor: 24
+  impale-charge: 24
+fire-seconds: 5
+held-fx: true   # lava flames around the hand while holding a Lava weapon
+meteor:
+  radius: 28
+  max-targets: 40
+slam:
+  radius: 10
+  explosion-power: 4
+  break-blocks: true
+spear:
+  oneshot-fall-distance: 15

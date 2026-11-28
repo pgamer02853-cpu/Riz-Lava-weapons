@@ -1,0 +1,16 @@
+name: LavaWeapons
+version: '${project.version}'
+main: com.rizgamer.lavaweapons.LavaWeapons
+api-version: '26.1'
+authors: [RIZGAMER]
+description: Lava Blade, Lava Hammer and Lava Spear - made by RIZGAMER
+commands:
+  lava:
+    description: Lava Weapons admin command
+    usage: /lava give <lava_blade|lava_hammer|lava_spear|all> [player]
+    aliases: [lw]
+    permission: lavaweapons.admin
+permissions:
+  lavaweapons.admin:
+    description: Give and manage Lava Weapons
+    default: op
